@@ -1,4 +1,4 @@
-{% set version = "0.7.0" %}
+{% set version = "0.7.1" %}
 
 package:
   name: fastplotlib
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/f/fastplotlib/fastplotlib-{{ version }}.tar.gz
-  sha256: 6c77270ddb7480454c36384a4c178d5c12f1eccb37414ca547723f48a8361ac0
+  sha256: 6414611ae07dd14f4d11761598de1a3a5504785cf1451d2b53fc1fa5de6af8b0
   patches:
     - 0001-loosen-pygfx-pin.patch
 
